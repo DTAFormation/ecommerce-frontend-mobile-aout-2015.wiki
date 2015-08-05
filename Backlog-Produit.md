@@ -21,7 +21,7 @@
 * USV013 - En tant que client, je peux choisir l'adresse  de livraison
 * USV014 - En tant que client, je peux choisir l'adresse  de facturation
 * USV015 - En tant que client, je peux effectuer le paiement
-* USV016 - En tant que client, je peux créer un compte
+* [USV016](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/10) - En tant que client, je peux créer un compte
 * USV018 - En tant que client, je peux modifier mes informations
 * USV019 - En tant que client, je peux consulter mes commandes
 * USV020 - En tant que client, je peux supprimer mon compte
