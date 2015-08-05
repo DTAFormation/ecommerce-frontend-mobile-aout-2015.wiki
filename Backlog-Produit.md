@@ -31,7 +31,7 @@
 # Technique
 * USV001T - Configurer outils
 * USV007T - Faire le design
-* USV008T - Creer maquette / index site 
+* USV008T - Créer maquette / index site 
 * USV010T - Générer modèle simplifié
 * USV011T - CRUD Produit, Client, Admin, Commande
 
