@@ -1,5 +1,5 @@
 # Projet ECommerce FrontEnd Mobile
-* Backlog du produit
-* Définition du DONE
-* Sprint 1
-* Sprint 2
+
+* Jenkins : http://5.196.89.85:8080/
+* Sonar : http://5.196.89.85:9000
+
