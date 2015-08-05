@@ -29,9 +29,8 @@
 * USV022 - En tant que client, je peux recevoir la confirmation de ma commande par mail
 
 # Technique
-* USV001T - Configurer outils
+* USV001T ([#2](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/2),[#3](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/3),[#4](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/4),[#5](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/5)) - Configurer outils
 * USV007T - Faire le design
 * USV008T - Créer maquette / index site 
 * USV010T - Générer modèle simplifié
 * USV011T - CRUD Produit, Client, Admin, Commande
-
