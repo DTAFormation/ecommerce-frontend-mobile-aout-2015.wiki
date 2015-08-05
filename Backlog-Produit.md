@@ -2,7 +2,7 @@
 * USV017 - En tant que client, je peux m'authentifier pour accéder à mon compte
 
 # Rayonnage
-* USV001 - En tant que client, je peux voir la liste des produits
+* [USV001](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/11) - En tant que client, je peux voir la liste des produits
 * USV002 - En tant que client, je peux voir les détails d'un produit
 * USV003 - En tant que client, je peux trier les produits 
 * USV004 - En tant que client, je peux rechercher les produits par mot clé
