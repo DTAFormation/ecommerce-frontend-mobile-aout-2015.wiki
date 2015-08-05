@@ -1,0 +1,33 @@
+# Profil
+* USV017 - En tant que client, je peux m'authentifier pour accéder à mon compte
+# Rayonnage
+* USV001 - En tant que client, je peux voir la liste des produits
+* USV002 - En tant que client, je peux voir les détails d'un produit
+* USV003 - En tant que client, je peux trier les produits 
+* USV004 - En tant que client, je peux rechercher les produits par mot clé
+* USV005 - En tant que client, je peux filtrer les produits par prix et catégorie
+# Caisse
+* USV006 - En tant que client, je peux supprimer des produits du panier
+* USV007 - En tant que client, je peux ajouter des produits du panier
+* USV008 - En tant que client, je peux vider le panier
+* USV010 - En tant que client, je peux modifier mon panier
+# Gestion Client
+* USV009 - En tant que client, je peux choisir le mode de paiement
+* USV011 - En tant que client, je peux choisir le mode de livraison
+* USV012 - En tant que client, je peux récupérer/générer ma facture
+* USV013 - En tant que client, je peux choisir l'adresse  de livraison
+* USV014 - En tant que client, je peux choisir l'adresse  de facturation
+* USV015 - En tant que client, je peux effectuer le paiement
+* USV016 - En tant que client, je peux créer un compte
+* USV018 - En tant que client, je peux modifier mes informations
+* USV019 - En tant que client, je peux consulter mes commandes
+* USV020 - En tant que client, je peux supprimer mon compte
+* USV021 - En tant que client, je peux contacter le SAV
+* USV022 - En tant que client, je peux recevoir la confirmation de ma commande par mail
+# Technique
+* USV001T - Configurer outils
+* USV007T - Faire le design
+* USV008T - Creer maquette / index site 
+* USV010T - Générer modèle simplifié
+* USV011T - CRUD Produit, Client, Admin, Commande
+
