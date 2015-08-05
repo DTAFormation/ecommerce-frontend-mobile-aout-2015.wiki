@@ -30,7 +30,7 @@
 
 # Technique
 * USV001T ([#2](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/2),[#3](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/3),[#4](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/4),[#5](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/5)) - Configurer outils
-* USV007T - Faire le design
+* [USV007T](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/13) - Faire le design
 * USV008T - Créer maquette / index site 
 * [USV010T](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/8)- Générer modèle simplifié
 * USV011T - CRUD Produit, Client, Admin, Commande
