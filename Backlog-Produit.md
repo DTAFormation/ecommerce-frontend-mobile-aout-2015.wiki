@@ -33,4 +33,4 @@
 * [USV007T](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/13) - Faire le design
 * USV008T - Créer maquette / index site 
 * [USV010T](https://github.com/DTAFormation/ecommerce-backend/issues/1)- Générer modèle simplifié
-* USV011T - CRUD Produit, Client, Admin, Commande
+* [USV011T] (https://github.com/DTAFormation/ecommerce-backend/issues/2)- CRUD Produit, Client, Admin, Commande
