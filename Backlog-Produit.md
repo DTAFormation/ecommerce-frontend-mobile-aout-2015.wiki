@@ -9,7 +9,7 @@
 * USV005 - En tant que client, je peux filtrer les produits par prix et catégorie
 
 # Caisse
-* USV006 - En tant que client, je peux supprimer des produits du panier
+* [USV006](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/16) - En tant que client, je peux supprimer des produits du panier
 * [USV007](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/7) - En tant que client, je peux ajouter des produits du panier
 * USV008 - En tant que client, je peux vider le panier
 * [USV010](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/15) - En tant que client, je peux modifier mon panier
