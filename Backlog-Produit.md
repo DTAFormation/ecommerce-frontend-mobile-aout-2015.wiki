@@ -1,5 +1,5 @@
 # Profil
-* USV017 - En tant que client, je peux m'authentifier pour accéder à mon compte
+* [USV017](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/9) - En tant que client, je peux m'authentifier pour accéder à mon compte
 
 # Rayonnage
 * [USV001](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/11) - En tant que client, je peux voir la liste des produits
