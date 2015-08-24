@@ -1,1 +1,23 @@
 # US retenue pour le sprint 2
+
+## Technique
+* USV011T - CRUD Commande
+* USV012T - Extraire une directive d'un produit d'un panier
+* USV013T - Extraire une directive d'un produit de l'écran magasin
+* USV014T - Test IHM écran de navigation (PROTRACTOR)
+* USV015T - Test IHM écran panier (PROTRACTOR)
+
+## Rayonnage
+* USV003 - En tant que client, je peux trier les produits
+* USV004 - En tant que client, je peux rechercher les produits par mot clé
+* USV005 - En tant que client, je peux filtrer les produits par prix et catégorie
+
+## Caisse
+* USV006 - En tant que client, je peux supprimer des produits du panier
+* USV008 - En tant que client, je peux vider le panier
+
+## Gestion Client
+* USV009 - En tant que client, je peux choisir le mode de paiement
+* USV011 - En tant que client, je peux choisir le mode de livraison
+* USV013 - En tant que client, je peux choisir l'adresse de livraison
+* USV015 - En tant que client, je peux effectuer le paiement
