@@ -37,5 +37,5 @@
 * [USV011T] (https://github.com/DTAFormation/ecommerce-backend/issues/2)- CRUD Produit, Client, Admin, Commande
 * [USV012T] - Extraire une directive d'un produit d'un panier
 * [USV013T] - Extraire une directive d'un produit de l'écran magasin
-* [USV014T] - Test IHM écran de navigation (PROTRACTOR)
+* [USV014T](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/26) - Test IHM écran de navigation (PROTRACTOR)
 * [USV015T] - Test IHM écran panier (PROTRACTOR)
