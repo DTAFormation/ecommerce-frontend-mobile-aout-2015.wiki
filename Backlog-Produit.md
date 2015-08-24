@@ -18,7 +18,7 @@
 * USV009 - En tant que client, je peux choisir le mode de paiement
 * USV011 - En tant que client, je peux choisir le mode de livraison
 * USV012 - En tant que client, je peux récupérer/générer ma facture
-* USV013 - En tant que client, je peux choisir l'adresse  de livraison
+* [USV013] (https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/25) - En tant que client, je peux choisir l'adresse  de livraison
 * USV014 - En tant que client, je peux choisir l'adresse  de facturation
 * [USV015](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/18) - En tant que client, je peux effectuer le paiement
 * [USV016](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/10) - En tant que client, je peux créer un compte
