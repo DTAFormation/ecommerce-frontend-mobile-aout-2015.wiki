@@ -19,5 +19,5 @@
 ## Gestion Client
 * USV009 - En tant que client, je peux choisir le mode de paiement
 * USV011 - En tant que client, je peux choisir le mode de livraison
-* USV013 - En tant que client, je peux choisir l'adresse de livraison
+* [USV013] (https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/25) - En tant que client, je peux choisir l'adresse de livraison
 * USV015 - En tant que client, je peux effectuer le paiement
