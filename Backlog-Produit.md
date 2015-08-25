@@ -4,9 +4,9 @@
 # Rayonnage
 * [USV001](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/11) - En tant que client, je peux voir la liste des produits
 * [USV002](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/14) - En tant que client, je peux voir les détails d'un produit
-* USV003 - En tant que client, je peux trier les produits 
-* USV004 - En tant que client, je peux rechercher les produits par mot clé
-* USV005 - En tant que client, je peux filtrer les produits par prix et catégorie
+* [USV003](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/28) - En tant que client, je peux trier les produits 
+* [USV004](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/31) - En tant que client, je peux rechercher les produits par mot clé
+* [USV005](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/32) - En tant que client, je peux filtrer les produits par prix 
 
 # Caisse
 * [USV006](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/16) - En tant que client, je peux supprimer des produits du panier
