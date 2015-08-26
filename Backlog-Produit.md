@@ -35,7 +35,7 @@
 * USV008T - Créer maquette / index site 
 * [USV010T](https://github.com/DTAFormation/ecommerce-backend/issues/1)- Générer modèle simplifié
 * [USV011T] (https://github.com/DTAFormation/ecommerce-backend/issues/2)- CRUD Produit, Client, Admin, Commande
-* [USV012T] - Extraire une directive d'un produit d'un panier
+* [USV012T](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/34) - Extraire une directive d'un produit d'un panier
 * [USV013T] (https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/29) - Extraire une directive d'un produit de l'écran magasin
 * [USV014T](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/26) - Test IHM écran de navigation (PROTRACTOR)
 * [USV015T](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/30) - Test IHM écran panier (PROTRACTOR)
