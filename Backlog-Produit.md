@@ -22,7 +22,7 @@
 * USV014 - En tant que client, je peux choisir l'adresse  de facturation
 * [USV015](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/18) - En tant que client, je peux effectuer le paiement
 * [USV016](https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/10) - En tant que client, je peux créer un compte
-* USV018 - En tant que client, je peux modifier mes informations
+* [USV018] (https://github.com/DTAFormation/ecommerce-frontend-mobile/issues/37) - En tant que client, je peux modifier mes informations
 * USV019 - En tant que client, je peux consulter mes commandes
 * USV020 - En tant que client, je peux supprimer mon compte
 * USV021 - En tant que client, je peux contacter le SAV
